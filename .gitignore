@@ -83,3 +83,6 @@ __pycache__/
 .pytest_cache/
 
 # Do not ignore source, docs, config, scripts, or curated reports.
+
+# Local reference/bootstrap archives
+Reference/*.zip
