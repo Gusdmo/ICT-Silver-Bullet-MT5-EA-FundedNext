@@ -1,0 +1,85 @@
+# Compiled MQL5 artifacts
+*.ex5
+*.ex4
+
+# MQL5 / MetaTrader generated logs and reports
+*.log
+*.tmp
+*.bak
+*.cache
+*.dat.tmp
+
+# MetaTrader tester caches and generated local artifacts
+tester/cache/
+Tester/cache/
+tester/files/
+Tester/files/
+tester/logs/
+Tester/logs/
+tester/history/
+Tester/history/
+*.opt
+*.gen
+*.fxt
+*.hst
+*.tks
+
+# Local runtime logs: keep directory, ignore generated log contents
+logs/*
+!logs/.gitkeep
+!logs/README.md
+
+# Screenshot outputs: keep notes if intentionally committed elsewhere
+logs/screenshots/*
+!logs/screenshots/.gitkeep
+
+# Backtest generated heavy/cache artifacts
+backtests/cache/
+backtests/tmp/
+backtests/raw/
+backtests/**/*.log
+
+# Keep curated backtest summaries/reports versionable
+!backtests/.gitkeep
+!backtests/**/*.md
+!backtests/**/*.html
+!backtests/**/*.csv
+!backtests/**/*.json
+!backtests/**/*.xml
+!backtests/**/*.set
+!backtests/**/*.ini
+
+# Handoff packages may be generated; commit only manifests/notes unless deliberately versioning a release artifact
+handoff/*.zip
+handoff/*.7z
+handoff/*.tar
+handoff/*.tar.gz
+!handoff/.gitkeep
+!handoff/**/*.md
+!handoff/**/*.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PowerShell transcripts and local environment files
+*.ps1xml
+*.pssc
+*.psrc
+.env
+.env.*
+!.env.example
+
+# Python/helper cache if tools are added later
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Do not ignore source, docs, config, scripts, or curated reports.

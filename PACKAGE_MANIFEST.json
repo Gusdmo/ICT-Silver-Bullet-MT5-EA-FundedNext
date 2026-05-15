@@ -1,0 +1,100 @@
+{
+  "package": "ICT Silver Bullet MT5 EA project initialization package",
+  "created_at_utc": "2026-05-15T18:34:44Z",
+  "intended_project_root": "E:\\Dev\\ICT-Silver-Bullet-MT5-EA-FundedNext",
+  "phase": "Phase 0 \u2014 Repository Bootstrap",
+  "contains_mql5_source": false,
+  "live_trading_approved": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "8c1af14a24ba92c9b72a4c99d68e2867c5bcba69908e411987b1a5d97c00dfea",
+      "bytes": 1442
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "70fb54a932c20f02cbe32d83b648f520a11bce1731f26309767c07bd5eb40451",
+      "bytes": 6795
+    },
+    {
+      "path": "CONFIG.ini",
+      "sha256": "f2df06d0dedd61045efef5461056c912d14e9bd2028701e4519e0dbcd05c26f4",
+      "bytes": 3968
+    },
+    {
+      "path": "PROJECT_PLAN.md",
+      "sha256": "1c7d6eeff46a959a49d8a246323b49797370610c3a70af3c15e2cc08d1ef3847",
+      "bytes": 13533
+    },
+    {
+      "path": "README.md",
+      "sha256": "1315aa082a10b469268ab30b88ec1e4666b2ff27ef31a50a7a55d35702a6edda",
+      "bytes": 4505
+    },
+    {
+      "path": "STRATEGY.md",
+      "sha256": "757f2ae42c9e8f77b4cae4622255cb4ccc4c0859802b44a92cfc2acccdb3a7a1",
+      "bytes": 6659
+    },
+    {
+      "path": "backtests/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/CODEX_INITIAL_PROMPT.md",
+      "sha256": "1048f9bd60564bfe246b2b791b92448a3c0d8b45ad5c44b3c89df54eb30046d0",
+      "bytes": 3065
+    },
+    {
+      "path": "docs/FUNDEDNEXT_RULES.md",
+      "sha256": "5a0a0507ec01d1060bb0c7424cb8500b5a1bceb462d4e25bcd933fc04791398f",
+      "bytes": 2901
+    },
+    {
+      "path": "docs/PHASE_1_STRATEGY_LOCKDOWN_PROMPT.md",
+      "sha256": "5fe797937b42e3140ae195517167e79195304c0bbeb2d736407d27cb683822fd",
+      "bytes": 2131
+    },
+    {
+      "path": "docs/PHASE_2_EA_SKELETON_PROMPT.md",
+      "sha256": "f330b7b50841ec894bd5a58088e75a1bb2ecf62599609091d76c57cd0f35b0f9",
+      "bytes": 2020
+    },
+    {
+      "path": "docs/RESEARCH_NOTES.md",
+      "sha256": "74ac815e53c5418bc884abd1a15a1951380a86c746215a25b3fc09128d09eb49",
+      "bytes": 2922
+    },
+    {
+      "path": "handoff/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "logs/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/bootstrap_local.ps1",
+      "sha256": "2da47df0df88b5ca1b053eab5d9e724a39944fc4be1473d0fbd011c75316c49a",
+      "bytes": 845
+    },
+    {
+      "path": "src/Indicators/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/README.md",
+      "sha256": "8c64be0788282935e8b379e0ab61fa43e4e84237f8deda9a4e4202e7dad189c5",
+      "bytes": 316
+    },
+    {
+      "path": "src/Utils/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}
